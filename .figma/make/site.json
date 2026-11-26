@@ -1,0 +1,10 @@
+{
+  "description": "Helps growers and researchers upload Moringa leaf images for disease classification, with a disease guide and clear insights into the AI analysis workflow.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
